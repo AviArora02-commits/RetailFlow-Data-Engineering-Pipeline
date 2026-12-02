@@ -1,0 +1,5 @@
+order_id,customer_id,product_id,order_date,quantity,unit_price
+O001,C01,P01,2026-11-01,2,25.50
+O002,C02,P02,2026-11-01,1,100.00
+O003,C01,P02,2026-11-02,3,100.00
+O004,C03,P01,2026-11-02,-2,25.50

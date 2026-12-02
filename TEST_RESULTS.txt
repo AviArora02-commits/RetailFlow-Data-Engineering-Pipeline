@@ -1,0 +1,73 @@
+test_bad_price (test_pipeline.PipelineTests.test_bad_price) ... ok
+test_incremental (test_pipeline.PipelineTests.test_incremental) ... ok
+test_initial (test_pipeline.PipelineTests.test_initial) ... ok
+test_quarantine (test_pipeline.PipelineTests.test_quarantine) ... ok
+test_replay (test_pipeline.PipelineTests.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.050s
+
+OK
+{"source": "data/batch1.csv", "status": "loaded", "accepted": 3, "rejected": 1}
+{"source": "data/batch2.csv", "status": "loaded", "accepted": 2, "rejected": 1}
+[
+  {
+    "order_date": "2026-11-01",
+    "orders": 2,
+    "units": 3,
+    "revenue": 151.0
+  },
+  {
+    "order_date": "2026-11-02",
+    "orders": 1,
+    "units": 3,
+    "revenue": 300.0
+  },
+  {
+    "order_date": "2026-11-03",
+    "orders": 2,
+    "units": 6,
+    "revenue": 100.0
+  }
+]
+[
+  {
+    "product_id": "P02",
+    "units": 4,
+    "revenue": 400.0
+  },
+  {
+    "product_id": "P01",
+    "units": 4,
+    "revenue": 102.0
+  },
+  {
+    "product_id": "P03",
+    "units": 4,
+    "revenue": 49.0
+  }
+]
+[
+  {
+    "source": "batch1.csv",
+    "accepted": 3,
+    "rejected": 1
+  },
+  {
+    "source": "batch2.csv",
+    "accepted": 2,
+    "rejected": 1
+  }
+]
+[
+  {
+    "reason": "Conflicting order ID",
+    "rows": 1
+  },
+  {
+    "reason": "Invalid quantity or price",
+    "rows": 1
+  }
+]
+{"source": "data/batch1.csv", "status": "skipped", "accepted": 0, "rejected": 0}
+{"source": "data/batch2.csv", "status": "skipped", "accepted": 0, "rejected": 0}
